@@ -1,0 +1,74 @@
+{
+  "realm": "dealership",
+  "enabled": true,
+  "accessTokenLifespan": 1800,
+  "clients": [
+    {
+      "clientId": "dealership-client",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "redirectUris": ["*"],
+      "webOrigins": ["*"]
+    }
+  ],
+  "roles": {
+    "realm": [
+      { "name": "CLIENT" },
+      { "name": "MANAGER" },
+      { "name": "SYSTEM_ADMIN" },
+      { "name": "WAREHOUSE_ADMIN" }
+    ]
+  },
+  "users": [
+    {
+      "id": "f8a36af3-f2d6-46ce-8cfd-9ac7075403dd",
+      "username": "client1",
+      "firstName": "Client",
+      "lastName": "User",
+      "email": "client1@dealership.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "requiredActions": [],
+      "credentials": [{ "type": "password", "value": "client1", "temporary": false }],
+      "realmRoles": ["CLIENT"]
+    },
+    {
+      "id": "1514e680-e3ea-4c00-b468-f1d1d91a607d",
+      "username": "manager1",
+      "firstName": "Manager",
+      "lastName": "User",
+      "email": "manager1@dealership.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "requiredActions": [],
+      "credentials": [{ "type": "password", "value": "manager1", "temporary": false }],
+      "realmRoles": ["MANAGER"]
+    },
+    {
+      "id": "9e425420-e1c0-403c-a390-54144226038e",
+      "username": "admin1",
+      "firstName": "Admin",
+      "lastName": "User",
+      "email": "admin1@dealership.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "requiredActions": [],
+      "credentials": [{ "type": "password", "value": "admin1", "temporary": false }],
+      "realmRoles": ["SYSTEM_ADMIN"]
+    },
+    {
+      "id": "facdc9e0-fa58-4bcd-a127-eb28bca416ca",
+      "username": "warehouse1",
+      "firstName": "Warehouse",
+      "lastName": "User",
+      "email": "warehouse1@dealership.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "requiredActions": [],
+      "credentials": [{ "type": "password", "value": "warehouse1", "temporary": false }],
+      "realmRoles": ["WAREHOUSE_ADMIN"]
+    }
+  ]
+}

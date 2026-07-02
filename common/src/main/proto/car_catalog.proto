@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package ru.beganovr.cars;
+
+option java_package = "ru.BeganovR.grpc";
+option java_multiple_files = true;
+
+service CarCatalogService {
+    rpc GetAvailableCars (GetAvailableCarsRequest) returns (GetAvailableCarsResponse);
+    rpc GetAvailableCarById (GetAvailableCarByIdRequest) returns (CarResponse);
+}
+
+message GetAvailableCarsRequest {}
+
+message GetAvailableCarsResponse {
+    repeated CarResponse cars = 1;
+}
+
+message GetAvailableCarByIdRequest {
+    string id = 1;
+}
+
+message CarResponse {
+    string id = 1;
+    string status = 2;
+    string brand = 3;
+    string model = 4;
+    string body = 5;
+    string drive = 6;
+    string color = 7;
+    string transmission_type = 8;
+    string price = 9;
+    bool available_for_test_drive = 10;
+    string engine_name = 11;
+    string engine_fuel_type = 12;
+    int32 engine_horse_power = 13;
+    double engine_volume = 14;
+}
